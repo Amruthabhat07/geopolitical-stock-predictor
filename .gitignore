@@ -1,0 +1,19 @@
+# Node modules (for React/JS)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment variables (IMPORTANT)
+.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/

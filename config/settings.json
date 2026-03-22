@@ -1,0 +1,12 @@
+{
+    "NEWSAPI_KEY": "YOUR_API_KEY_HERE",
+    "TICKERS": ["AAPL", "MSFT", "^GSPC"],
+    "DEFAULT_START_DATE": "2020-01-01",
+    "DEFAULT_END_DATE": null,
+    "NEWS_LANGUAGE": "en",
+    "NEWS_COUNTRY_FILTERS": [],
+    "DATA_DIR": "data",
+    "RAW_STOCK_DIR": "data/raw/stocks",
+    "RAW_NEWS_DIR": "data/raw/news",
+    "PROCESSED_DIR": "data/processed"
+  }
